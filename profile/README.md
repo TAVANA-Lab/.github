@@ -3,7 +3,7 @@
   <h1>TAVANA AI Research | توانا</h1>
   <p><strong>Efficient AI. Accessible Intelligence.</strong></p>
   <p>CPU-First · Persian-Focused · Evidence-Driven</p>
-  <p><a href="https://huggingface.co/TAVANA-Lab">Hugging Face</a> · <a href="https://huggingface.co/spaces/TAVANA-Lab/website">Research website</a></p>
+  <p><a href="https://huggingface.co/TAVANA-Lab">Hugging Face</a> · <a href="https://tavana-lab.github.io/website/">Research website</a> · <a href="https://github.com/TAVANA-Lab/research">Research archive</a></p>
 </div>
 
 ## Our mission

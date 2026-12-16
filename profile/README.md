@@ -20,11 +20,19 @@ TAVANA is an independent research initiative dedicated to efficient, accessible 
 - Quantization, evaluation, retention and computational efficiency.
 - Reproducible research and transparent bilingual reporting.
 
-## Research releases
-
-| Release | Status | Artifacts |
-|---|---|---|
-| TR-001 — Granite Knowledge Acquisition Pilot v0.1 | Exploratory, E2; not independently replicated | [Dataset](https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot) · [English report](https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot/blob/989d1af35187cb7f4c0bdb556022512312f8f214/TR-001-EN.md) · [گزارش فارسی](https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot/blob/989d1af35187cb7f4c0bdb556022512312f8f214/TR-001-FA.md) |
+<!-- TAVANA:RELEASES:BEGIN -->
+<h2>Research releases</h2>
+<h3>TR-001 — Granite Knowledge Acquisition Pilot v0.1</h3>
+<p>Exploratory · E2 — Actual CPU-only factual adaptation observations; exploratory technical note, not peer-reviewed or independently replicated.</p>
+<p><a href="https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot">Research artifact</a> · <a href="https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot/blob/989d1af35187cb7f4c0bdb556022512312f8f214/TR-001-FA.md">گزارش فارسی</a> · <a href="https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot/blob/989d1af35187cb7f4c0bdb556022512312f8f214/TR-001-EN.md">English report</a> · <a href="https://github.com/TAVANA-Lab/research/tree/31b2fb69b5086edaa83ba4e91c5b1e112f2ec3c0/TR-001/v0.1">GitHub</a></p>
+<p>Reuse license: not granted</p>
+<div dir="rtl" lang="fa"><h2>انتشارهای پژوهشی</h2>
+<h3>TR-001 — مطالعه مقدماتی یادگیری دانش Granite v0.1</h3>
+<p>مقدماتی · E2 — داده‌های اجرای واقعی یادگیری هدفمند دانش روی CPU؛ گزارش فنی مقدماتی، بدون داوری همتا و تکرار مستقل.</p>
+<p><a href="https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot">مجموعه‌داده / محصول</a> · <a href="https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot/blob/989d1af35187cb7f4c0bdb556022512312f8f214/TR-001-FA.md">گزارش فارسی</a> · <a href="https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot/blob/989d1af35187cb7f4c0bdb556022512312f8f214/TR-001-EN.md">English report</a> · <a href="https://github.com/TAVANA-Lab/research/tree/31b2fb69b5086edaa83ba4e91c5b1e112f2ec3c0/TR-001/v0.1">GitHub</a></p>
+<p>مجوز بازاستفاده: اعطا نشده</p>
+</div>
+<!-- TAVANA:RELEASES:END -->
 
 We publish findings with explicit limitations, distinguish preliminary observations from validated results, and do not claim model superiority without supporting evidence. Artifact-specific licenses apply.
 
@@ -45,7 +53,5 @@ We publish findings with explicit limitations, distinguish preliminary observati
 <li>پژوهش بازتولیدپذیر و گزارش‌دهی شفاف دوزبانه</li>
 </ul>
 
-<h2>انتشارهای پژوهشی</h2>
-<p><strong>TR-001 — مطالعه مقدماتی یادگیری دانش Granite، نسخه ۰٫۱:</strong> سطح شواهد E2؛ بدون تکرار مستقل. <a href="https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot">مجموعه‌داده</a> | <a href="https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot/blob/989d1af35187cb7f4c0bdb556022512312f8f214/TR-001-FA.md">گزارش فارسی</a> | <a href="https://huggingface.co/datasets/TAVANA-Lab/TR-001-granite-knowledge-pilot/blob/989d1af35187cb7f4c0bdb556022512312f8f214/TR-001-EN.md">گزارش انگلیسی</a></p>
 <p>یافته‌ها را همراه محدودیت‌ها منتشر می‌کنیم و مشاهدات مقدماتی را از نتایج اعتبارسنجی‌شده متمایز می‌دانیم. مجوز هر محصول پژوهشی مستقل تعیین می‌شود.</p>
 </div>
